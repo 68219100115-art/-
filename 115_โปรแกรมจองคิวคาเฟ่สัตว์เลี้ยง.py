@@ -88,5 +88,5 @@ Original file is located at
 #     st.success(f"ยอดชำระ{total:,}บาท")
 # st.caption("BOOKING Pet Café")
 
-from google.colab import files
-files.download("app.py")
+
+
